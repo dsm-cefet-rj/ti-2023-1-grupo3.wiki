@@ -17,7 +17,7 @@ Para utilizar o sistema de agendamento de consultas, é necessário criar uma co
 ### Mais informações
 Para mais informações sobre o projeto, acesse as seguintes páginas:
 
-* [Termo de Abertura]()
+* [Termo de Abertura](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/Termo-de-Abertura)
 * [Sobre nós]()
 * [Como utilizar]()
 * [Funcionalidades]()
