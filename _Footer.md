@@ -1,0 +1,28 @@
+# ​​PAC - Plataforma de Agendamento de Consultas​ 
+
+Este é um projeto para controle de agendamento de consultas com psicólogos, que tem como objetivo facilitar o processo de marcação de consultas e gerenciamento de agendas para os profissionais de psicologia.
+
+### Sobre o projeto
+O projeto foi desenvolvido com o intuito de proporcionar um ambiente digital para que os pacientes possam agendar suas consultas de forma simples e rápida, além de ajudar os profissionais de psicologia a gerenciar suas agendas e atender seus pacientes de forma mais ágil e eficiente.
+
+### Funcionalidades
+* Agendamento de consultas
+* Gerenciamento de agendas dos profissionais
+* Perfil do paciente com histórico de consultas
+* Confirmação de consultas por e-mail
+
+### Como utilizar
+Para utilizar o sistema de agendamento de consultas, é necessário criar uma conta de usuário. Depois disso, é possível navegar pelo sistema e marcar consultas com os profissionais disponíveis. Já como psicólogo, é possível visualizar o histórico de consultas e gerenciar a agenda dos profissionais.
+
+### Mais informações
+Para mais informações sobre o projeto, acesse as seguintes páginas:
+
+* [Termo de Abertura]()
+* [Sobre nós]()
+* [Como utilizar]()
+* [Funcionalidades]()
+* [Projeto]()
+* [Editar]()
+
+### Contato
+Estamos sempre trabalhando para melhorar o sistema e atender as necessidades dos nossos usuários. Caso tenha alguma sugestão ou dúvida, entre em contato conosco através do e-mail [contato@controledeagendamentodeconsultas.com](mailto:contato@controledeagendamentodeconsultas.com).
