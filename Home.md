@@ -18,11 +18,11 @@ Para utilizar o sistema de agendamento de consultas, é necessário criar uma co
 Para mais informações sobre o projeto, acesse as seguintes páginas:
 
 * [Termo de Abertura](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/Termo-de-Abertura)
+* [Planejamento do Escopo e Tempo](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/Planejamento-do-Escopo-e-Tempo)
 * [Sobre nós]()
 * [Como utilizar]()
 * [Funcionalidades]()
 * [Projeto]()
-* [Editar]()
 
 ### Contato
 Estamos sempre trabalhando para melhorar o sistema e atender as necessidades dos nossos usuários. Caso tenha alguma sugestão ou dúvida, entre em contato conosco através do e-mail [contato@controledeagendamentodeconsultas.com](mailto:contato@controledeagendamentodeconsultas.com).
