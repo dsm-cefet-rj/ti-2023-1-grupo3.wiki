@@ -1,6 +1,6 @@
 # Termo de Abertura
 ## Índice
-1. Disposições Gerais
+1. [Disposições Gerais](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/Termo-de-Abertura#1-disposi%C3%A7%C3%B5es-gerais)
 1. Referências Normativas
 1. Termos, Notações, Abreviaturas 
 1. Finalidade do Projeto 
