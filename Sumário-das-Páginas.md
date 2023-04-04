@@ -3,7 +3,8 @@ Para mais informações sobre o projeto, acesse as seguintes páginas:
 
 ### Páginas
 > [Termo de Abertura](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/Termo-de-Abertura)
-*Disposições Gerais
+
+* Disposições Gerais
 * Referências Normativas
 * Termos, Notações, Abreviaturas
 * Finalidade do Projeto
