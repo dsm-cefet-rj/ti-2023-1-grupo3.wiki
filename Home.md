@@ -17,12 +17,12 @@ Para utilizar o sistema de agendamento de consultas, é necessário criar uma co
 ### Mais informações
 Para mais informações sobre o projeto, acesse as seguintes páginas:
 
-* [Termo de Abertura](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/Termo-de-Abertura)
+* [Termo de Abertura](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/1.-Termo-de-Abertura)
 * [Planejamento do Escopo e Tempo](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/2.-Planejamento-do-Escopo-e-Tempo)
 * [Planejamento de Custo](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/3.-Planejamento-de-Custo)
-* [Planejamento de Qualidade](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/4.-Planejamento-de-Qualidade)
-* [Planejamento de Comunicação e Risco](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/5.-Planejamento-de-Comunica%C3%A7%C3%A3o-e-Risco)
-* [Planejamento de Risco](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/6.-Planejamento-de-Risco#riscos)
+* [Planejamento de Qualidade](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/4.-Planejamento-de-Qualidade
+* [Planejamento de Comunicação](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/5.-Planejamento-de-Comunica%C3%A7%C3%A3o)
+* [Planejamento de Risco](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/wiki/6.-Planejamento-de-Risco)
 
 ### Contato
 Estamos sempre trabalhando para melhorar o sistema e atender as necessidades dos nossos usuários. Caso tenha alguma sugestão ou dúvida, entre em contato conosco através do e-mail [contato@controledeagendamentodeconsultas.com](mailto:contato@controledeagendamentodeconsultas.com).
