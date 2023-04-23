@@ -14,6 +14,15 @@ O projeto foi desenvolvido com o intuito de proporcionar um ambiente digital par
 ### Como utilizar
 Para utilizar o sistema de agendamento de consultas, é necessário criar uma conta de usuário. Depois disso, é possível navegar pelo sistema e marcar consultas com os profissionais disponíveis. Já como psicólogo, é possível visualizar o histórico de consultas e gerenciar a agenda dos profissionais.
 
+### Padrões
+Como dever dos gestores, durante o desenvolvimento do projeto, as entregas deverão ser divididas em etapas e essas etapas serão subdivididas em tarefas, classificando-as como: Tarefas Novas(Features), Correção de Bugs(Bugfix), e para tarefas maiores, Épicos(Epic).
+
+Os Épicos deverão ser divididas em tarefas menores sempre que possível.
+
+Além disso, como forma de garantir a qualidade para manutenção da Plataforma, é dever do desenvolvedor seguir alguns padrões conhecidos na programação. Dentre eles, a utilização de boas práticas de programação, como por exemplo, indentação e nomenclatura autoexplicativa de funções e variáveis, são pontos obrigatórios.
+
+Tal medida facilitará o desenvolvimento, como também a manutenção dos códigos, bem como a compreensão do mesmo, além de reduzir as chances de ocorrência de erros.
+
 ### Mais informações
 Para mais informações sobre o projeto, acesse as seguintes páginas:
 
