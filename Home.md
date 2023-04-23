@@ -12,7 +12,12 @@ O projeto foi desenvolvido com o intuito de proporcionar um ambiente digital par
 * Confirmação de consultas por e-mail
 
 ### Como utilizar
-Para utilizar o sistema de agendamento de consultas, é necessário criar uma conta de usuário. Depois disso, é possível navegar pelo sistema e marcar consultas com os profissionais disponíveis. Já como psicólogo, é possível visualizar o histórico de consultas e gerenciar a agenda dos profissionais.
+
+- **Modo Cliente**:
+  - Para utilizar o sistema de agendamento de consultas, é necessário criar uma conta de usuário. Depois disso, é possível navegar pelo sistema e marcar consultas com os profissionais disponíveis. Já como psicólogo, é possível visualizar o histórico de consultas e gerenciar a agenda dos profissionais.
+
+- **Modo Desenvolvedor**:
+  - Entrar no seguinte link:  [README do Projeto](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/blob/main/README.md)
 
 ### Padrões
 Como dever dos gestores, durante o desenvolvimento do projeto, as entregas deverão ser divididas em etapas e essas etapas serão subdivididas em tarefas, classificando-as como: Tarefas Novas(Features), Correção de Bugs(Bugfix), e para tarefas maiores, Épicos(Epic).
