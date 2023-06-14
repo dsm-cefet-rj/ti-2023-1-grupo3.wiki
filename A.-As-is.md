@@ -6,20 +6,20 @@
 
 ## Camada de visão
 
-*frontend/src/pages/
-*frontend/src/components/
+* frontend/src/pages/
+* frontend/src/components/
 
 ## Camada de controle
 
-*frontend/src/helpers
-*frontend/src/services
-*frontend/src/store
+* frontend/src/helpers
+* frontend/src/services
+* frontend/src/store
 
 ## Camada de modelo
 
-*_Na confecção deste trabalho foi percebido um atraso no backend do código, no dia 14/06 na confecção deste item, o backend continua incompleto_
-*backend/routes
-*backend/bin/www
+* _Na confecção deste trabalho foi percebido um atraso no backend do código, no dia 14/06 na confecção deste item, o backend continua incompleto_
+* backend/routes
+* backend/bin/www
 
 # Lista de componentes
 
