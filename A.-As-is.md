@@ -1,0 +1,42 @@
+# Arquitetura identificada
+
+# Padrões de projeto identificados
+
+# Organização de módulos
+
+## Camada de visão
+
+*frontend/src/pages/
+*frontend/src/components/
+
+## Camada de controle
+
+*frontend/src/helpers
+*frontend/src/services
+*frontend/src/store
+
+## Camada de modelo
+
+*_Na confecção deste trabalho foi percebido um atraso no backend do código, no dia 14/06 na confecção deste item, o backend continua incompleto_
+*backend/routes
+*backend/bin/www
+
+# Lista de componentes
+
+| **Módulo** | **Responsabilidade**                                                                                                                                  |
+|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| index      | Tem a função de renderizar o principal elemento da aplicação                                                                                          |
+| AppRouter  | É onde estão concentradas as rotas paras as diferentes páginas da aplicação                                                                           |
+| Pages      | Onde estão localizadas páginas que contém diferentes informações e componentes visuais                                                                |
+| Components | Para evitar redundâncias durante a criação da aplicação, é feito o uso de componentes que são chamados para serem renderizados sempre que necessário. |
+| Services   | Interage com o Store para gerenciar o estado dos dados da aplicação, inclui métodos como inclusão, exclusão, atualização e obtenção.                  |
+| Store      | O Store é responsável por salvar o estado atual dos dados da aplicação.                                                                               |
+| Helpers    | Aqui estão localizados validadores para as informações importantes para aplicação como CPF e horários.                                                |
+| Routes     | Esta é uma parte do back-end responsável por fazer as rotas de dados entre o front end e o back end                                                   |
+
+# Diagrama de componentes
+
+![DiagramaFrontEnd3](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/92016d63-d50c-41da-8429-ded4f015bdbd)
+
+# Diagrama de atividades
+
