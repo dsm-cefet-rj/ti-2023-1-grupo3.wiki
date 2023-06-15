@@ -2,7 +2,7 @@
 
 ## Facade
 
-* Dentro das pastas ***pages*** e ***components*** existe um arquivo ***index.js*** que são utilizados como fachada para a exportação dos módulos.
+* Dentro dos dois campos do projeto, tanto no Front-End como no Back-End encontram-se arquivos ***index.js*** que são utilizados como fachada para a exportação dos módulos.
 
 ## Insira padrão de projeto
 
