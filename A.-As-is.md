@@ -2,6 +2,10 @@
 
 # Padrões de projeto identificados
 
+## Facade
+
+* Dentro dos dois campos do projeto, tanto no Front-End como no Back-End encontram-se arquivos ***index.js*** que são utilizados como fachada para a exportação dos módulos.
+
 # Organização de módulos
 
 ## Camada de visão
