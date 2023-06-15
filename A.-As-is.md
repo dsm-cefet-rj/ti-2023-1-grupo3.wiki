@@ -4,7 +4,7 @@
 
 ## Facade
 
-* Dentro dos dois campos do projeto, tanto no Front-End como no Back-End encontram-se arquivos ***index.js*** que são utilizados como fachada para a exportação dos módulos.
+* Esse padrão estrutural foi identificado dentro dos dois campos do projeto, tanto no Front-End como no Back-End encontram-se arquivos ***index.js*** que são utilizados como ponto de entrada para um sistema mais complexo (no caso, a exportação dos módulos).
 
 # Organização de módulos
 
