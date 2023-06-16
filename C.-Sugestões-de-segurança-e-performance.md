@@ -4,16 +4,16 @@
 
 * Vocês identificaram os recursos confidenciais contidos no sistema?
 
-R: No momento, a aplicação ainda não possui nenhum tipo de login para que cada usuário possua uma senha de acesso. O grupo pretende realizar isso ainda na parte do backend que está incompleto, mas não sabe se conseguirá usar a autenticação jwt pra gerar um token no server side.
+**R: No momento, a aplicação ainda não possui nenhum tipo de login para que cada usuário possua uma senha de acesso. O grupo pretende realizar isso ainda na parte do backend que está incompleto, mas não sabe se conseguirá usar a autenticação jwt pra gerar um token no server side.**
 
-Sugestão: Finalizar o backend pelo menos com a arquitetura BASIC para possuir um tipo de login, caso não consiga finalizar a implementação da autenticação jwt.
+**Sugestão: Finalizar o backend pelo menos com a arquitetura BASIC para possuir um tipo de login, caso não consiga finalizar a implementação da autenticação jwt.**
 
 
 * Vocês identificaram os conjuntos de entidades (principais) que precisam ter acesso a esses recursos?
 
-R: Sim, o grupo identificou que apenas a entidade usuário possuirá acesso a esse recurso por meio da sua senha de acesso que será implementada.
+**R: Sim, o grupo identificou que apenas a entidade usuário possuirá acesso a esse recurso por meio da sua senha de acesso que será implementada.**
 
-Sugestão: No caso da aplicação do grupo, como existe o usuário principal que será o paciente, não vejo a necessidade de outras entidades precisarem de acesso a esse recurso. Sem sugestões.
+**Sugestão: No caso da aplicação do grupo, como existe o usuário principal que será o paciente, não vejo a necessidade de outras entidades precisarem de acesso a esse recurso. Sem sugestões.**
 
 
 * Vocês identificaram as necessidades do sistema para garantias de integridade da informação?
