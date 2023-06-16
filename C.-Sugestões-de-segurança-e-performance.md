@@ -9,7 +9,7 @@ R: No momento, a aplicação ainda não possui nenhum tipo de login para que cad
 Sugestão: Finalizar o backend pelo menos com a arquitetura BASIC para possuir um tipo de login, caso não consiga finalizar a implementação da autenticação jwt.
 
 
-* Vocês identificaram os conjuntos de entidades (principais) que precisam ter acesso a esses recursos?**
+* Vocês identificaram os conjuntos de entidades (principais) que precisam ter acesso a esses recursos?
 
 R: Sim, o grupo identificou que apenas a entidade usuário possuirá acesso a esse recurso por meio da sua senha de acesso que será implementada.
 
