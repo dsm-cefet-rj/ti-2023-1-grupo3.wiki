@@ -1,4 +1,4 @@
-# Arquitetura identificada
+# Estilo Arquitetural identificado
 O estilo arquitetural identificado é o cliente servidor, um tipo específico da arquitetura em camadas, onde há uma camada cliente (FrontEnd) que faz chamados para o servidor (BackEnd), é característica também deste estilo o fato de que o cliente não faz chamadas com outros clientes.
 Outro fato importante é que a arquitetura da aplicação pode ser definida também como uma SPA (_single page application_) onde é carregada uma única página e o conteúdo é dinamicamente gerado invés de carregamento de outras páginas, isso é feito utilizando o _React_.
 
