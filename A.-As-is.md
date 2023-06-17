@@ -4,7 +4,14 @@
 
 ## Facade
 
-* Esse padrão estrutural foi identificado dentro dos dois campos do projeto, tanto no Front-End como no Back-End encontram-se arquivos ***index.js*** que são utilizados como ponto de entrada para um sistema mais complexo (no caso, a exportação dos módulos).
+Esse padrão estrutural foi identificado dentro dos dois campos do projeto, tanto no Front-End como no Back-End encontram-se arquivos ***index.js*** que são utilizados como ponto de entrada para um sistema mais complexo (no caso, a exportação dos módulos).
+
+## Proxy
+
+Esse padrão foi encontrado dentro dos campos de validação do projeto, os ***validationSchema.js***.
+O Proxy fornece um objeto intermediário para controlar o acesso a outro objeto.
+Permite adicionar funcionalidades extras, como controle de acesso, validações ou caching, sem modificar o objeto real.
+Ajuda a melhorar a segurança, desempenho e modularidade do sistema.
 
 # Organização de módulos
 
