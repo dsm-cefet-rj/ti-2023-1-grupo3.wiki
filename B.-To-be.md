@@ -40,3 +40,26 @@ No Backend sugerimos separar em diferentes módulos (Controllers e Middlewares) 
 ![BackendToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/5963f9d1-37e9-4814-b285-3fc67829d4d5)
 ## Frontend
 # Diagrama de atividades
+O diagrama de atividades tem como objetivo demonstrar as atividades
+executadas pelo sistema através de um fluxograma. As sugestões de
+alterações são referentes às atividades realizadas "Ações na Tela de Perfil
+do Usuário" e "Marcar uma Consulta" nos diagramas abaixo.
+
+## Ações na Tela de Perfil do Usuário
+Como alteração do diagrama As-Is, o usuário poderá escolher também
+se deseja editar os seus dados do perfil após visualizar o perfil. Caso o
+usuário opte por editar perfil ou cancelar agendamento, após concluído
+retorna-se para a página anterior. Além disso, seria adicionada a
+funcionalidade do usuário ter a opção de retornar à tela inicial caso não
+quisesse mais realizar uma das atividades disponíveis no menu do usuário.
+
+![DiagramaAtividadeAcoesPerfilUsuarioToBe drawio](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/bd2d8b6c-93df-406a-8a29-dea865cf7f19)
+
+
+## Marcar uma Consulta
+Como alteração do diagrama As-Is, o usuário poderia buscar um
+especialista específico através de uma barra de pesquisa com filtro de busca.
+
+![DiagramaAtividadeMarcarConsulta-ToBe drawio](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/b3cb3b2a-f482-449a-a9a3-1f35d5af8cd4)
+
+
