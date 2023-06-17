@@ -36,7 +36,7 @@ No Backend sugerimos separar em diferentes módulos (Controllers e Middlewares) 
 
 
 # Diagrama de componentes
-
+## Backend
 ![BackendToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/5963f9d1-37e9-4814-b285-3fc67829d4d5)
-
+## Frontend
 # Diagrama de atividades
