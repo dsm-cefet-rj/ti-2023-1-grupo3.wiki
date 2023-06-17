@@ -26,9 +26,13 @@ Simplifica a manipulação e recuperação de dados, permitindo a reutilização
 * backend/controllers/
 * backend/middlewares/
 * backend/routes.js
+* backend/DAO.js
 
 ## Camada de modelo
 * backend/models/
+
+## Motivação
+No Backend sugerimos separar em diferentes módulos (Controllers e Middlewares) e ter um routes.js para que as rotas não fiquem sobrecarregadas, seguindo a ideia de que cada módulo tenha a sua própria responsabilidade e de fácil localização para futuras manutenções
 
 
 # Diagrama de componentes
