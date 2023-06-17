@@ -25,6 +25,9 @@ Simplifica a manipulação e recuperação de dados, permitindo a reutilização
 
 ## Camada de controle
 
+* frontend/src/helpers
+* frontend/src/services
+* frontend/src/store
 * backend/controllers/
 * backend/middlewares/
 * backend/routes.js
@@ -36,8 +39,15 @@ Simplifica a manipulação e recuperação de dados, permitindo a reutilização
 ## Motivação
 No Backend sugerimos separar em diferentes módulos (Controllers e Middlewares) e ter um routes.js para que as rotas não fiquem sobrecarregadas, seguindo a ideia de que cada módulo tenha a sua própria responsabilidade e de fácil localização para futuras manutenções.
 
-O código do frontend utiliza demasiados index.js para cada componente e página da aplicação para export destes, algo desnecessário. Sendo assim é recomendado que o export seja feito dentro do componente para diminuir o número de módulos da aplicação.
+O código do frontend utiliza demasiados index.js para cada componente e página da aplicação para export destes, algo desnecessário. Sendo assim é recomendado que o export seja feito dentro do componente para diminuir o número de módulos da aplicação. Além disso foi adicionado os padrões sugeridos Observer e DAO.
 
+# Lista de componentes sugeridos
+| Módulo      | Responsabilidade                                                                                                                                                                                              |
+|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Controllers | Módulo que serve para ser chamado pelas rotas e chamar os diferentes Models para realizar transações no banco de dados                                                                                        |
+| Middlewares | Módulo onde ficam os diferentes códigos responsáveis por interagir com autenticações e front end                                                                                                              |
+| DAO         | Este padrão é responsável por fornecer uma abstração para interagir com a camada de armazenamento de dados (banco de dados, API, etc.), onde será utilizado certamente para armazenar credenciais dos logins. |
+| Observer    | Permite a comunicação e sincronização eficiente entre componentes.                                                                                                                                            |
 
 
 # Diagrama de componentes
@@ -46,6 +56,8 @@ O código do frontend utiliza demasiados index.js para cada componente e página
 ![BackendToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/c18137c4-f775-42d4-bffe-ab97e472506c)
 
 ## Frontend
+
+![FrontEndToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/71afaa4d-592f-454b-a0b1-7cb7001d5b47)
 
 
 
