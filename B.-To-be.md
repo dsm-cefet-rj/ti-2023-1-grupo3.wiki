@@ -8,8 +8,6 @@ Define uma dependência um para muitos entre objetos, de modo que quando um obje
 Permite a comunicação e sincronização eficiente entre componentes.
 Será útil para atualizar componentes da interface do usuário quando o estado subjacente é alterado.
 
-Iremos trazer sugestões também para padrões de software úteis no desenvolvimento do backend, caso aplicável.
-
 ## DAO (Data Access Object):
 
 Separa a lógica de acesso aos dados do restante da aplicação.
