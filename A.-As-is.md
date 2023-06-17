@@ -45,8 +45,12 @@ _Na confecção deste trabalho foi percebido um atraso no backend do código, no
 | Services   | Interage com o Store para gerenciar o estado dos dados da aplicação, inclui métodos como inclusão, exclusão, atualização e obtenção.                  |
 | Store      | O Store é responsável por salvar o estado atual dos dados da aplicação.                                                                               |
 | Helpers    | Aqui estão localizados validadores para as informações importantes para aplicação como CPF e horários.                                                |
-| Routes     | Esta é uma parte do back-end responsável por fazer as rotas de dados entre o front end e o back end    
-| Models     | Esta parte tem a responsabilidade de definir quais são os atributos das diferentes entidades da aplicação                                                  | Authenticate     | Este código é responsável pela autenticação do usuário, uma medida de segurança que utiliza jwt e passport para impedir invasões de terceiros num usuário logado na aplicação |
+| Routes     | Esta é uma parte do back-end responsável por fazer as rotas de dados entre o front end e o back end 
+|   
+| Models     | Esta parte tem a responsabilidade de definir quais são os atributos das diferentes entidades da aplicação  
+|                                                
+| Authenticate     | Este código é responsável pela autenticação do usuário, uma medida de segurança que utiliza jwt e passport para impedir invasões de terceiros num usuário logado na aplicação 
+|
 
 # Diagrama de componentes
 ## Backend
