@@ -48,8 +48,13 @@ _Na confecção deste trabalho foi percebido um atraso no backend do código, no
 | Models     | Esta parte tem a responsabilidade de definir quais são os atributos das diferentes entidades da aplicação                                                  |
 
 # Diagrama de componentes
+## Backend
+![BackendAsIs](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/3d28240f-4c70-4641-a404-2770c6beaed6)
 
+## Frontend
 ![DiagramaFrontEnd3](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/92016d63-d50c-41da-8429-ded4f015bdbd)
 
 # Diagrama de atividades
+
+
 
