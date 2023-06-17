@@ -1,4 +1,4 @@
-# Arquitetura sugerida
+# Estilo Arquitetural sugerido
 
 # Padrões sugeridos
 
