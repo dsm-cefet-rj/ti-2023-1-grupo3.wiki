@@ -1,4 +1,5 @@
 # Estilo Arquitetural sugerido
+Como identificado anteriormente o estilo arquitetural de Cliente - Servidor é bom para esta aplicação e não precisa de mudanças, além disso o single page application também é um ponto forte e agiliza o usuário em trafegar por poucas páginas com conteúdo gerado dinamicamente. No sentido de estilos não há sugestões.
 
 # Padrões sugeridos
 
