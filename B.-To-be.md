@@ -19,12 +19,6 @@ Fornece uma abstração para interagir com a camada de armazenamento de dados (b
 Simplifica a manipulação e recuperação de dados, permitindo a reutilização do código.
 
 
-## Proxy
-
-Fornece um objeto intermediário para controlar o acesso a outro objeto.
-Permite adicionar funcionalidades extras, como controle de acesso, validações ou caching, sem modificar o objeto real.
-Ajuda a melhorar a segurança, desempenho e modularidade do sistema.
-
 
 
 # Organização sugerida
