@@ -24,6 +24,7 @@ Simplifica a manipulação e recuperação de dados, permitindo a reutilização
 * frontend/src/components/
 
 ## Camada de controle
+
 * backend/controllers/
 * backend/middlewares/
 * backend/routes.js
@@ -33,7 +34,10 @@ Simplifica a manipulação e recuperação de dados, permitindo a reutilização
 * backend/models/
 
 ## Motivação
-No Backend sugerimos separar em diferentes módulos (Controllers e Middlewares) e ter um routes.js para que as rotas não fiquem sobrecarregadas, seguindo a ideia de que cada módulo tenha a sua própria responsabilidade e de fácil localização para futuras manutenções
+No Backend sugerimos separar em diferentes módulos (Controllers e Middlewares) e ter um routes.js para que as rotas não fiquem sobrecarregadas, seguindo a ideia de que cada módulo tenha a sua própria responsabilidade e de fácil localização para futuras manutenções.
+
+O código do frontend utiliza demasiados index.js para cada componente e página da aplicação para export destes, algo desnecessário. Sendo assim é recomendado que o export seja feito dentro do componente para diminuir o número de módulos da aplicação.
+
 
 
 # Diagrama de componentes
