@@ -42,8 +42,13 @@ O código do frontend utiliza demasiados index.js para cada componente e página
 
 # Diagrama de componentes
 ## Backend
-![BackendToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/5963f9d1-37e9-4814-b285-3fc67829d4d5)
+
+![BackendToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/c18137c4-f775-42d4-bffe-ab97e472506c)
+
 ## Frontend
+
+
+
 # Diagrama de atividades
 O diagrama de atividades tem como objetivo demonstrar as atividades
 executadas pelo sistema através de um fluxograma. As sugestões de
