@@ -18,6 +18,17 @@ Simplifica a manipulação e recuperação de dados, permitindo a reutilização
 
 
 # Organização sugerida
+## Camada de visão
+* frontend/src/pages/
+* frontend/src/components/
+
+## Camada de controle
+* backend/controllers/
+* backend/middlewares/
+* backend/routes.js
+
+## Camada de modelo
+* backend/models/
 
 # Diagrama de componentes
 ![BackendToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/578737b4-b606-4305-9ad7-7047568f4282)
