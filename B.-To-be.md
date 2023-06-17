@@ -30,8 +30,9 @@ Simplifica a manipulação e recuperação de dados, permitindo a reutilização
 ## Camada de modelo
 * backend/models/
 
-# Diagrama de componentes
-![BackendToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/578737b4-b606-4305-9ad7-7047568f4282)
 
+# Diagrama de componentes
+
+![BackendToBe](https://github.com/dsm-cefet-rj/ti-2023-1-grupo3/assets/72893497/5963f9d1-37e9-4814-b285-3fc67829d4d5)
 
 # Diagrama de atividades
