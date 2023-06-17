@@ -14,6 +14,7 @@ Permite adicionar funcionalidades extras, como controle de acesso, validações 
 Ajuda a melhorar a segurança, desempenho e modularidade do sistema.
 
 # Organização de módulos
+_Na confecção deste trabalho foi percebido um atraso no backend do código, no dia 17/06 na confecção deste item, o backend continua incompleto_
 
 ## Camada de visão
 
@@ -25,12 +26,12 @@ Ajuda a melhorar a segurança, desempenho e modularidade do sistema.
 * frontend/src/helpers
 * frontend/src/services
 * frontend/src/store
+* backend/routes
 
 ## Camada de modelo
 
-* _Na confecção deste trabalho foi percebido um atraso no backend do código, no dia 14/06 na confecção deste item, o backend continua incompleto_
-* backend/routes
-* backend/bin/www
+* backend/models
+
 
 # Lista de componentes
 
@@ -43,7 +44,8 @@ Ajuda a melhorar a segurança, desempenho e modularidade do sistema.
 | Services   | Interage com o Store para gerenciar o estado dos dados da aplicação, inclui métodos como inclusão, exclusão, atualização e obtenção.                  |
 | Store      | O Store é responsável por salvar o estado atual dos dados da aplicação.                                                                               |
 | Helpers    | Aqui estão localizados validadores para as informações importantes para aplicação como CPF e horários.                                                |
-| Routes     | Esta é uma parte do back-end responsável por fazer as rotas de dados entre o front end e o back end                                                   |
+| Routes     | Esta é uma parte do back-end responsável por fazer as rotas de dados entre o front end e o back end    
+| Models     | Esta parte tem a responsabilidade de definir quais são os atributos das diferentes entidades da aplicação                                                  |
 
 # Diagrama de componentes
 
